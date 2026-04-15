@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+dist/
+deployments/localhost/
+deployments/hardhat/
+.env
+typechain-types/
+build-info/
+*.log
+.DS_Store
+.vscode/settings.json
