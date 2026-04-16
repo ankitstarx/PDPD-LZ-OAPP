@@ -1,4 +1,4 @@
-# PDPDtOFT - PeggyTheDeadPoolDogCoin Omnichain Fungible Token
+# PDPD-OFT - PeggyTheDeadPoolDogCoin Omnichain Fungible Token
 
 This project implements an Omnichain Fungible Token (OFT) for PeggyTheDeadPoolDogCoin using LayerZero protocol, enabling cross-chain transfers across multiple blockchain networks.
 
